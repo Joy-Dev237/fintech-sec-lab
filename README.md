@@ -1,2 +1,2 @@
 # fintech-sec-lab
-Laboratoire de sécurité mobile money et fintech — CEMAC
+Laboratoire de sécurité mobile money et fintech - CEMAC
