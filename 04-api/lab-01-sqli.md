@@ -39,6 +39,10 @@ Dans une application de Mobile Money, si un paramètre comme `account_id` ou `tr
 - Lister les soldes de tous les comptes clients.
 - Contourner les restrictions d'affichage (masquer les transactions suspectes).
 - Pire, si la faille est dans une requête de mise à jour, il pourrait modifier le solde de son propre compte (`UPDATE accounts SET balance = 999999 WHERE user_id = 1`).
+<img width="3837" height="2157" alt="Screenshot 2026-12-02 112946" src="https://github.com/user-attachments/assets/47e63fd1-bfa2-4260-8952-15e63edf80a8" />
+<img width="3837" height="1852" alt="Screenshot 2026-12-02 140024" src="https://github.com/user-attachments/assets/c785eeef-16e9-4be5-8de1-e23d43866228" />
+<img width="3835" height="2015" alt="Screenshot 2026-12-02 140039" src="https://github.com/user-attachments/assets/01507acd-3ff3-4f8c-b288-bb22c0180cd3" />
+<img width="3837" height="2020" alt="Screenshot 2026-12-02 140255" src="https://github.com/user-attachments/assets/f080e1b3-981b-4ccf-8ac5-440c296bec3a" />
 
 ## 6. Remédiation (Comment corriger)
 Pour se protéger, les développeurs ne doivent **jamais** concaténer les entrées utilisateur directement dans une requête SQL.
