@@ -7,6 +7,7 @@ Contourner l'authentification de l'application pour se connecter en tant qu'admi
 - **Requête interceptée :** `POST /login` (paramètres `username` et `password`)
 - **Payload injecté :** `administrator'--`
 - **Requête modifiée envoyée :** `username=administrator'--&password=peu_importe`
+<img width="3152" height="1610" alt="Screenshot 2026-12-03 142551" src="https://github.com/user-attachments/assets/86c66752-6f68-4e6f-98b8-2123ce353d23" />
 
 ## 3. Analyse et Compréhension
 La requête d'origine vérifie les identifiants : `SELECT * FROM users WHERE username = '...' AND password = '...'`.
