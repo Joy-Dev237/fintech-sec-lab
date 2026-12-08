@@ -6,6 +6,13 @@ Déterminer le nombre exact de colonnes retournées par la requête d'origine en
 ## 2. L'attaque
 - **Requête interceptée :** `GET /filter?category=Gifts`
 - **Payload final envoyé :** `GET /filter?category=Gifts' UNION SELECT NULL, NULL, NULL-- HTTP/2`
+<img width="3152" height="1632" alt="Screenshot 2026-12-08 115107" src="https://github.com/user-attachments/assets/7cdc0498-b253-40ec-881c-006db3dca7bf" />
+<img width="1660" height="495" alt="Screenshot 2026-12-08 115353" src="https://github.com/user-attachments/assets/6799563b-f9b4-40ac-a086-346f399ab810" />
+<img width="3130" height="1660" alt="Screenshot 2026-12-08 115749" src="https://github.com/user-attachments/assets/c8cdbe02-0685-4b7b-9cb5-8b6c96624d61" />
+<img width="2932" height="1585" alt="Screenshot 2026-12-08 121553" src="https://github.com/user-attachments/assets/79d7ecf4-670e-45c3-912b-46b3477d367a" />
+
+
+
 
 ## 3. Analyse et Compréhension
 La requête d'origine sélectionne des colonnes pour afficher les produits. 
